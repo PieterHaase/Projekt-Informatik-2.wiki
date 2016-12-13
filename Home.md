@@ -20,3 +20,4 @@ Es können entweder zwei Spieler gegeneinander, oder ein Spieler gegen den Compu
 
 ###Mockup einer grafischen Oberfläche:
  
+![](http://imgur.com/a/NiUhH)
